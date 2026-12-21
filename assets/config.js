@@ -1,6 +1,6 @@
-// Cau hinh san pham & tai khoan nhan chuyen khoan (sua tai file nay khi doi gia / them Zalo)
+// Cấu hình sản phẩm & tài khoản nhận chuyển khoản (chỉ cần sửa tại file này khi đổi giá / thêm Zalo)
 window.SITE_CONFIG = {
-  "brandName": "AI Video Skill ? V13",
+  "brandName": "AI Video Skill · V13",
   "bankCode": "TCB",
   "bankName": "Techcombank",
   "bankBin": "970407",
@@ -13,37 +13,37 @@ window.SITE_CONFIG = {
   "packages": [
     {
       "id": "standard",
-      "name": "G?i Ti?u Chu?n ? T? C?i & D?ng Tr?n ??i",
-      "shortName": "G?i Ti?u Chu?n",
-      "badge": "Ph? bi?n",
+      "name": "Gói Tiêu Chuẩn — Tự Cài & Dùng Trọn Đời",
+      "shortName": "Gói Tiêu Chuẩn",
+      "badge": "Phổ biến",
       "price": 299000,
       "originalPrice": 599000,
       "memoPrefix": "VSKILL STD",
-      "tagline": "??y ?? b? Skill + ??ng c? d?ng video V13 + t?i li?u c?i ??t t?ng b??c.",
+      "tagline": "Đầy đủ bộ Skill + động cơ dựng video V13 + tài liệu cài đặt từng bước.",
       "features": [
-        "Tr?n b? Skill t? ??ng nghi?n c?u YouTube & vi?t k?ch b?n v?n n?i ti?ng Vi?t",
-        "??ng c? ?? h?a chuy?n ??ng 4 v? tr? + 12 d?ng th? & bi?u ?? t? di?n ho?t",
-        "C?u h?nh gi?ng ??c AI ??ng nh?t, ??ng b? h?nh?ti?ng t? ??ng & nh?c/SFX s?ch",
-        "Kh?a c?ng v?ng an to?n TikTok / Reels / YouTube Shorts (9:16 & 16:9)",
-        "Quy tr?nh ch?y 100% tr?n Google Colab (m?y y?u v?n d?ng m??t)",
-        "H??ng d?n c?i ??t chi ti?t b?ng ti?ng Vi?t + mi?n ph? c?p nh?t b?n v?"
+        "Trọn bộ Skill tự động nghiên cứu YouTube & viết kịch bản văn nói tiếng Việt",
+        "Động cơ đồ họa chuyển động 4 vũ trụ + 12 dạng thẻ & biểu đồ tự diễn hoạt",
+        "Cấu hình giọng đọc AI đồng nhất, đồng bộ hình–tiếng tự động & nhạc/SFX sạch",
+        "Khóa cứng vùng an toàn TikTok / Reels / YouTube Shorts (9:16 & 16:9)",
+        "Quy trình chạy 100% trên Google Colab (máy yếu vẫn dựng mượt)",
+        "Hướng dẫn cài đặt chi tiết bằng tiếng Việt + miễn phí cập nhật bản vá"
       ]
     },
     {
       "id": "vip",
-      "name": "G?i VIP ? Tr?n B? + H? Tr? C?i 1-1 T?i Khi Ra Video",
-      "shortName": "G?i VIP 1-1",
-      "badge": "Khuy?n d?ng",
+      "name": "Gói VIP — Trọn Bộ + Hỗ Trợ Cài 1-1 Tới Khi Ra Video",
+      "shortName": "Gói VIP 1-1",
+      "badge": "Khuyên dùng",
       "price": 599000,
       "originalPrice": 999000,
       "memoPrefix": "VSKILL VIP",
-      "tagline": "D?nh cho ng??i b?n r?n ho?c kh?ng r?nh k? thu?t ? c?i xong ch?y ngay.",
+      "tagline": "Dành cho người bận rộn hoặc không rành kỹ thuật — cài xong chạy ngay.",
       "features": [
-        "To?n b? quy?n l?i c?a G?i Ti?u Chu?n (d?ng v?nh vi?n, kh?ng ph? th?ng)",
-        "H? tr? c?i ??t tr?c ti?p 1-1 cho t?i khi xu?t th?nh c?ng video ??u ti?n",
-        "T?y ch?nh ri?ng b?ng m?u, watermark th??ng hi?u & c?u Outro cho k?nh c?a b?n",
-        "T?ng s?n c?u h?nh t? ??ng ??ng g?i SEO & ??ng ?a n?n t?ng",
-        "?u ti?n h? tr? k? thu?t nhanh khi c?p nh?t n?n t?ng m?i"
+        "Toàn bộ quyền lợi của Gói Tiêu Chuẩn (dùng vĩnh viễn, không phí tháng)",
+        "Hỗ trợ cài đặt trực tiếp 1-1 cho tới khi xuất thành công video đầu tiên",
+        "Tùy chỉnh riêng bảng màu, watermark thương hiệu & câu Outro cho kênh của bạn",
+        "Tặng sẵn cấu hình tự động đóng gói SEO & đăng đa nền tảng",
+        "Ưu tiên hỗ trợ kỹ thuật nhanh khi cập nhật nền tảng mới"
       ]
     }
   ]
